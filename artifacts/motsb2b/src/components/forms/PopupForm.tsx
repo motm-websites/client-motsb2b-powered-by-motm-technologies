@@ -129,7 +129,7 @@ export function PopupForm() {
             exit={{ scale: 0.95, opacity: 0 }}
             transition={{ type: 'spring', duration: 0.3 }}
             onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-2xl bg-[rgba(8,20,40,0.95)] backdrop-blur-xl rounded-xl border border-primary/30 shadow-2xl shadow-primary/10 max-h-[90vh] overflow-y-auto"
+            className="relative w-full max-w-2xl bg-white backdrop-blur-xl rounded-xl border border-border shadow-2xl max-h-[90vh] overflow-y-auto"
           >
             {/* Header with urgency if preselected */}
             {preselectedService && step === 1 && (
@@ -141,7 +141,7 @@ export function PopupForm() {
             {/* Close button */}
             <button
               onClick={closeForm}
-              className="absolute top-4 right-4 p-2 rounded-lg hover:bg-white/5 transition-colors"
+              className="absolute top-4 right-4 p-2 rounded-lg hover:bg-black/5 transition-colors"
             >
               <X className="w-5 h-5 text-muted-foreground" />
             </button>

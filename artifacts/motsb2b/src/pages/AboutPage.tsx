@@ -58,7 +58,7 @@ export function AboutPage() {
       </Helmet>
 
       {/* Page Hero */}
-      <section className="py-20 bg-gradient-to-b from-background via-[#0A1628]/30 to-background">
+      <section className="py-20 bg-gradient-to-b from-background via-muted/50 to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             variants={staggerContainer}
@@ -88,7 +88,7 @@ export function AboutPage() {
             viewport={{ once: true }}
           >
             <h2 className="text-2xl md:text-3xl font-display font-bold mb-6">What we are built to do</h2>
-            <div className="prose prose-lg prose-invert max-w-none">
+            <div className="prose prose-lg max-w-none">
               <p className="text-muted-foreground leading-relaxed">
                 MOTSB2B is a commercial acquisition property — built to capture high-intent B2B searches and convert them
                 into booked pipeline. Every element — copy, structure, outreach — is optimized for commercial conversion.
@@ -104,7 +104,7 @@ export function AboutPage() {
       </section>
 
       {/* Stats Band */}
-      <section className="py-16 bg-gradient-to-b from-[#0A1628]/30 to-background">
+      <section className="py-16 bg-gradient-to-b from-muted/60 to-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <Card className="text-center p-8">
@@ -153,7 +153,7 @@ export function AboutPage() {
       </section>
 
       {/* Execution Values */}
-      <section className="py-20 bg-gradient-to-b from-background to-[#0A1628]/30">
+      <section className="py-20 bg-gradient-to-b from-background to-muted/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading eyebrow="HOW WE OPERATE" title="Proven. Transparent. Accountable. Embedded." />
           <motion.div
@@ -204,7 +204,7 @@ export function AboutPage() {
       </section>
 
       {/* Closing CTA */}
-      <section className="py-20 bg-gradient-to-b from-[#0A1628]/30 to-background">
+      <section className="py-20 bg-gradient-to-b from-muted/60 to-background">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

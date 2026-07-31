@@ -20,7 +20,7 @@ export function InsightsPage() {
       </Helmet>
 
       {/* Hero */}
-      <section className="py-20 bg-gradient-to-b from-background via-[#0A1628]/30 to-background">
+      <section className="py-20 bg-gradient-to-b from-background via-muted/50 to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div variants={staggerContainer} initial="hidden" animate="visible" className="space-y-6">
             <motion.p variants={fadeInUp} className="text-sm font-semibold text-primary uppercase tracking-wider">

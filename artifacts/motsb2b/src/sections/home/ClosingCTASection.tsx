@@ -10,8 +10,7 @@ export function ClosingCTASection() {
   return (
     <section className="py-20 relative overflow-hidden">
       {/* Rich accent background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-[#0A1628] to-primary/10" />
-      <div className="absolute inset-0 bg-gradient-to-t from-background/50 to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-muted to-primary/5" />
 
       <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <motion.div

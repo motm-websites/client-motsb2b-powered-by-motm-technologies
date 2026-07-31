@@ -10,7 +10,7 @@ export function ImageFallback({ icon: Icon, className }: ImageFallbackProps) {
   return (
     <div className={cn(
       'w-full h-full flex items-center justify-center relative overflow-hidden',
-      'bg-gradient-to-br from-[#0A1628] to-[#0D1F35]',
+      'bg-gradient-to-br from-muted to-border',
       className
     )}>
       {/* Subtle radial gradient overlay */}

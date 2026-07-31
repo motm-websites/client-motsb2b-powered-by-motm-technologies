@@ -61,7 +61,7 @@ export function ContactPage() {
       </Helmet>
 
       {/* Hero */}
-      <section className="py-20 bg-gradient-to-b from-background via-[#0A1628]/30 to-background">
+      <section className="py-20 bg-gradient-to-b from-background via-muted/50 to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div variants={staggerContainer} initial="hidden" animate="visible" className="space-y-6">
             <motion.p variants={fadeInUp} className="text-sm font-semibold text-primary uppercase tracking-wider">
@@ -119,7 +119,7 @@ export function ContactPage() {
               </Card>
 
               {/* Map Placeholder */}
-              <div className="aspect-video rounded-xl border border-border bg-gradient-to-br from-[#0A1628] to-[#0D1F35] flex items-center justify-center">
+              <div className="aspect-video rounded-xl border border-border bg-gradient-to-br from-muted to-border flex items-center justify-center">
                 <div className="text-center">
                   <MapPin className="w-12 h-12 text-primary/20 mx-auto mb-2" />
                   <p className="text-muted-foreground text-sm">

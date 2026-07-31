@@ -9,7 +9,7 @@ export function Footer() {
   const { openForm } = useForm();
 
   return (
-    <footer className="bg-[#030810] border-t border-border">
+    <footer className="bg-[#f4f4f1] border-t border-border">
       {/* OG Brand Banner */}
       <div className="relative overflow-hidden h-32 border-b border-border">
         <img
@@ -17,7 +17,7 @@ export function Footer() {
           alt="MOTSB2B — India's search-first B2B pipeline generation property"
           className="w-full h-full object-cover opacity-60"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#030810]/80 via-transparent to-[#030810]/80" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#f4f4f1]/80 via-transparent to-[#f4f4f1]/80" />
         <div className="absolute inset-0 flex items-center justify-center">
           <p className="text-sm font-display font-semibold text-primary/80 uppercase tracking-widest">
             India's search-first B2B pipeline generation property

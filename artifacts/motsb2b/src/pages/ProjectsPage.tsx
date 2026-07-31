@@ -23,7 +23,7 @@ export function ProjectsPage() {
       </Helmet>
 
       {/* Hero */}
-      <section className="py-20 bg-gradient-to-b from-background via-[#0A1628]/30 to-background">
+      <section className="py-20 bg-gradient-to-b from-background via-muted/50 to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div variants={staggerContainer} initial="hidden" animate="visible" className="space-y-6">
             <motion.p variants={fadeInUp} className="text-sm font-semibold text-primary uppercase tracking-wider">
@@ -44,7 +44,7 @@ export function ProjectsPage() {
         {caseStudies.map((caseStudy, index) => (
           <section
             key={caseStudy.id}
-            className={index % 2 === 0 ? 'py-20' : 'py-20 bg-gradient-to-b from-[#0A1628]/20 to-transparent'}
+            className={index % 2 === 0 ? 'py-20' : 'py-20 bg-gradient-to-b from-muted/60 to-transparent'}
           >
             <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
               <motion.div
@@ -105,7 +105,7 @@ export function ProjectsPage() {
       </div>
 
       {/* Capabilities Band */}
-      <section className="py-20 bg-gradient-to-b from-[#0A1628]/30 to-background">
+      <section className="py-20 bg-gradient-to-b from-muted/60 to-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             title="Our delivery backbone — 100+ engineers and specialists across B2B lead generation, industrial sales, and industrial marketing."

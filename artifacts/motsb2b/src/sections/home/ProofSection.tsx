@@ -12,7 +12,7 @@ export function ProofSection() {
   const [featured, ...others] = caseStudies;
 
   return (
-    <section className="py-20 bg-gradient-to-b from-background to-[#0A1628]/30">
+    <section className="py-20 bg-gradient-to-b from-background to-muted/60">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="PROOF"

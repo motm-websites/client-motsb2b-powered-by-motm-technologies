@@ -157,7 +157,7 @@ export function InsightsPostPage() {
       </Helmet>
 
       {/* Article Hero */}
-      <section className="py-20 bg-gradient-to-b from-background via-[#0A1628]/30 to-background">
+      <section className="py-20 bg-gradient-to-b from-background via-muted/50 to-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div initial="hidden" animate="visible" variants={fadeInUp}>
             <Link href="/insights" className="inline-flex items-center text-primary mb-6 hover:gap-2 transition-all group">
@@ -222,7 +222,7 @@ export function InsightsPostPage() {
       </article>
 
       {/* Related Posts */}
-      <section className="py-20 bg-gradient-to-b from-background to-[#0A1628]/30">
+      <section className="py-20 bg-gradient-to-b from-background to-muted/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-display font-bold mb-8">Related Articles</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">

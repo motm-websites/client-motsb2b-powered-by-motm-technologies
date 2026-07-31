@@ -67,56 +67,56 @@
   --radius-xl: calc(var(--radius) + 4px);
 }
 
-/* DARK MODE (committed throughout) */
+/* LIGHT MODE */
 :root {
-  --button-outline: rgba(255, 255, 255, 0.1);
-  --badge-outline: rgba(255, 255, 255, 0.05);
+  --button-outline: rgba(0, 0, 0, 0.1);
+  --badge-outline: rgba(0, 0, 0, 0.05);
 
-  --opaque-button-border-intensity: 9;
+  --opaque-button-border-intensity: -8;
 
-  --elevate-1: rgba(255, 255, 255, 0.04);
-  --elevate-2: rgba(255, 255, 255, 0.09);
+  --elevate-1: rgba(0, 0, 0, 0.03);
+  --elevate-2: rgba(0, 0, 0, 0.06);
 
-  /* Near-black background */
-  --background: 217 60% 4%;
-  --foreground: 210 40% 98%;
+  /* Warm white background */
+  --background: 50 30% 99%;
+  --foreground: 0 0% 7%;
 
   /* Subtle borders */
-  --border: 217 40% 15%;
-  --input: 217 40% 25%;
+  --border: 40 15% 88%;
+  --input: 40 15% 80%;
   --ring: 24 100% 55%;
 
   /* Card surfaces */
-  --card: 217 50% 8%;
-  --card-foreground: 210 40% 98%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 7%;
   --card-border: 24 100% 55% / 0.12;
 
-  /* Sidebar (not used but required) */
-  --sidebar: 217 50% 8%;
-  --sidebar-foreground: 210 40% 98%;
-  --sidebar-border: 217 40% 15%;
+  /* Sidebar (not actively used) */
+  --sidebar: 40 20% 97%;
+  --sidebar-foreground: 0 0% 7%;
+  --sidebar-border: 40 15% 88%;
   --sidebar-primary: 24 100% 55%;
-  --sidebar-primary-foreground: 217 60% 4%;
-  --sidebar-accent: 217 50% 12%;
-  --sidebar-accent-foreground: 210 40% 98%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 40 20% 93%;
+  --sidebar-accent-foreground: 0 0% 7%;
   --sidebar-ring: 24 100% 55%;
 
   /* Popover */
-  --popover: 217 45% 10%;
-  --popover-foreground: 210 40% 98%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 7%;
   --popover-border: 24 100% 55% / 0.2;
 
   /* Primary (orange accent) */
   --primary: 24 100% 55%;
   --primary-foreground: 0 0% 100%;
 
-  /* Secondary (mid-blue) */
-  --secondary: 217 50% 25%;
-  --secondary-foreground: 210 40% 98%;
+  /* Secondary (warm light gray surface) */
+  --secondary: 40 20% 93%;
+  --secondary-foreground: 0 0% 20%;
 
-  /* Muted (subtle text/backgrounds) */
-  --muted: 217 40% 15%;
-  --muted-foreground: 215 20% 65%;
+  /* Muted (subtle warm gray) */
+  --muted: 40 20% 95%;
+  --muted-foreground: 0 0% 47%;
 
   /* Accent (orange) */
   --accent: 24 100% 55%;
@@ -139,14 +139,14 @@
   --app-font-mono: 'SF Mono', Menlo, Monaco, 'Courier New', monospace;
   --radius: 0.75rem;
 
-  --shadow-2xs: 0px 1px 2px 0px rgba(0, 0, 0, 0.3);
-  --shadow-xs: 0px 1px 3px 0px rgba(0, 0, 0, 0.4);
-  --shadow-sm: 0px 2px 4px -1px rgba(0, 0, 0, 0.4), 0px 1px 2px -1px rgba(0, 0, 0, 0.3);
-  --shadow: 0px 4px 6px -1px rgba(0, 0, 0, 0.5), 0px 2px 4px -2px rgba(0, 0, 0, 0.3);
-  --shadow-md: 0px 6px 12px -2px rgba(0, 0, 0, 0.5), 0px 3px 6px -3px rgba(0, 0, 0, 0.3);
-  --shadow-lg: 0px 10px 20px -3px rgba(0, 0, 0, 0.6), 0px 4px 8px -4px rgba(0, 0, 0, 0.4);
-  --shadow-xl: 0px 20px 40px -4px rgba(0, 0, 0, 0.7), 0px 8px 16px -6px rgba(0, 0, 0, 0.5);
-  --shadow-2xl: 0px 30px 60px -8px rgba(0, 0, 0, 0.8);
+  --shadow-2xs: 0px 1px 2px 0px rgba(0, 0, 0, 0.04);
+  --shadow-xs: 0px 1px 3px 0px rgba(0, 0, 0, 0.06);
+  --shadow-sm: 0px 2px 4px -1px rgba(0, 0, 0, 0.06), 0px 1px 2px -1px rgba(0, 0, 0, 0.04);
+  --shadow: 0px 4px 6px -1px rgba(0, 0, 0, 0.08), 0px 2px 4px -2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0px 6px 12px -2px rgba(0, 0, 0, 0.10), 0px 3px 6px -3px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0px 10px 20px -3px rgba(0, 0, 0, 0.12), 0px 4px 8px -4px rgba(0, 0, 0, 0.07);
+  --shadow-xl: 0px 20px 40px -4px rgba(0, 0, 0, 0.14), 0px 8px 16px -6px rgba(0, 0, 0, 0.08);
+  --shadow-2xl: 0px 30px 60px -8px rgba(0, 0, 0, 0.16);
 
   --tracking-normal: 0em;
   --spacing: 0.25rem;
@@ -216,7 +216,7 @@
     background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
     pointer-events: none;
     z-index: 9999;
-    opacity: 0.5;
+    opacity: 0.2;
   }
 }
 
@@ -271,8 +271,8 @@
 /* Blueprint grid pattern */
 .blueprint-grid {
   background-image: 
-    linear-gradient(rgba(249, 115, 22, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(249, 115, 22, 0.03) 1px, transparent 1px);
+    linear-gradient(rgba(249, 115, 22, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(249, 115, 22, 0.06) 1px, transparent 1px);
   background-size: 50px 50px;
 }
 
