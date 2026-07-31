@@ -1,34 +1,34 @@
 export const images = {
-  heroPoster: '/images/hero-poster.png',
-  
+  heroPoster: '/images/hero-poster.webp',
+
   // Services
-  serviceLeadGen: '/images/service-lead-generation.png',
-  serviceABM: '/images/service-abm.png',
-  serviceAppointment: '/images/service-appointment-setting.png',
-  serviceDemandGen: '/images/service-demand-generation.png',
-  serviceSDR: '/images/service-sdr-outsourcing.png',
-  serviceSalesOutsourcing: '/images/service-sales-outsourcing.png',
-  
-  // Industries
-  industryManufacturing: '/images/industry-manufacturing.png',
-  industryEngineering: '/images/industry-engineering.png',
-  industryAutomation: '/images/industry-automation.png',
-  industryPackaging: '/images/industry-packaging.png',
-  industryElectrical: '/images/industry-electrical.png',
-  industryEquipment: '/images/industry-industrial-equipment.png',
-  industryRenewable: '/images/industry-renewable-energy.png',
-  industrySoftware: '/images/industry-b2b-software.png',
-  
+  serviceLeadGen: '/images/service-lead-generation.webp',
+  serviceABM: '/images/service-abm.webp',
+  serviceAppointment: '/images/service-appointment-setting.webp',
+  serviceDemandGen: '/images/service-demand-generation.webp',
+  serviceSDR: '/images/service-sdr-outsourcing.webp',
+  serviceSalesOutsourcing: '/images/service-sales-outsourcing.webp',
+
+  // Industries (only those with downloaded images)
+  industryManufacturing: '/images/industry-manufacturing.webp',
+  industryEngineering: '/images/industry-engineering.webp',
+  industryAutomation: '/images/industry-automation.webp',
+  industryPackaging: '',
+  industryElectrical: '',
+  industryEquipment: '',
+  industryRenewable: '/images/industry-renewable-energy.webp',
+  industrySoftware: '',
+
   // Projects/Proof
-  proofEPC: '/images/proof-epc.png',
-  proofManufacturing: '/images/proof-manufacturing.png',
-  proofAutomation: '/images/proof-automation.png',
-  
+  proofEPC: '/images/proof-epc.webp',
+  proofManufacturing: '/images/proof-manufacturing.webp',
+  proofAutomation: '/images/proof-automation.webp',
+
   // Insights
-  insightPost1: '/images/insight-lead-generation.png',
-  insightPost2: '/images/insight-abm.png',
-  insightPost3: '/images/insight-sdr.png',
-  
+  insightPost1: '/images/insight-lead-generation.webp',
+  insightPost2: '/images/insight-abm.webp',
+  insightPost3: '/images/insight-sdr.webp',
+
   // Meta
-  ogImage: '/images/og-image.png',
+  ogImage: '/images/og-image.webp',
 } as const;

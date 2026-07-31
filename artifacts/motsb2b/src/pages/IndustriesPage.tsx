@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/Button';
 import { Badge } from '@/components/ui/Badge';
 import { useForm } from '@/components/forms/FormContext';
 import { industries } from '@/data/industries';
+import { images } from '@/data/images';
 import { staggerContainer, fadeInUp } from '@/lib/animations';
 
 export function IndustriesPage() {
@@ -40,49 +41,65 @@ export function IndustriesPage() {
 
       {/* Industry Sections */}
       <div className="space-y-0">
-        {industries.map((industry, index) => (
-          <section
-            key={industry.id}
-            className={index % 2 === 0 ? 'py-20' : 'py-20 bg-gradient-to-b from-[#0A1628]/20 to-transparent'}
-          >
-            <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: '-100px' }}
-                transition={{ delay: 0.1 }}
-                className="space-y-6"
-              >
-                <div className="flex items-center gap-4">
-                  <industry.icon className="w-12 h-12 text-primary flex-shrink-0" />
-                  <div>
-                    <Badge variant="orange" className="mb-2">
-                      {industry.name}
-                    </Badge>
-                    <h2 className="text-3xl font-display font-bold">{industry.name}</h2>
-                  </div>
-                </div>
+        {industries.map((industry, index) => {
+          const imgSrc = images[industry.image as keyof typeof images];
+          const hasImage = !!imgSrc;
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                  <div>
-                    <h3 className="text-lg font-display font-semibold text-destructive mb-2">The Challenge</h3>
-                    <p className="text-muted-foreground">{industry.pain}</p>
+          return (
+            <section
+              key={industry.id}
+              className={index % 2 === 0 ? 'py-20' : 'py-20 bg-gradient-to-b from-[#0A1628]/20 to-transparent'}
+            >
+              <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <motion.div
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: '-100px' }}
+                  transition={{ delay: 0.1 }}
+                  className="space-y-6"
+                >
+                  <div className="flex items-center gap-4">
+                    <industry.icon className="w-12 h-12 text-primary flex-shrink-0" />
+                    <div>
+                      <Badge variant="orange" className="mb-2">
+                        {industry.name}
+                      </Badge>
+                      <h2 className="text-3xl font-display font-bold">{industry.name}</h2>
+                    </div>
                   </div>
-                  <div>
-                    <h3 className="text-lg font-display font-semibold text-primary mb-2">Our Solution</h3>
-                    <p className="text-muted-foreground">{industry.solution}</p>
+
+                  {/* Industry image — shown only for industries with a real downloaded image */}
+                  {hasImage && (
+                    <div className="aspect-[16/6] rounded-xl overflow-hidden border border-primary/20">
+                      <img
+                        src={imgSrc}
+                        alt={industry.name}
+                        className="w-full h-full object-cover"
+                      />
+                    </div>
+                  )}
+
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                      <h3 className="text-lg font-display font-semibold text-destructive mb-2">The Challenge</h3>
+                      <p className="text-muted-foreground">{industry.pain}</p>
+                    </div>
+                    <div>
+                      <h3 className="text-lg font-display font-semibold text-primary mb-2">Our Solution</h3>
+                      <p className="text-muted-foreground">{industry.solution}</p>
+                    </div>
                   </div>
-                </div>
 
-                <p className="text-lg text-muted-foreground leading-relaxed">{industry.full_description}</p>
+                  <p className="text-lg text-muted-foreground leading-relaxed">{industry.full_description}</p>
 
-                <Button onClick={() => openForm()} variant="outline">
-                  Get Started for {industry.name}
-                </Button>
-              </motion.div>
-            </div>
-          </section>
-        ))}
+                  <Button onClick={() => openForm()} variant="outline">
+                    Get Started for {industry.name}
+                  </Button>
+                </motion.div>
+              </div>
+            </section>
+          );
+        })}
       </div>
     </>
   );

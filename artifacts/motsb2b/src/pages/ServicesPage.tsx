@@ -5,9 +5,9 @@ import { SectionHeading } from '@/components/ui/SectionHeading';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { Badge } from '@/components/ui/Badge';
-import { ImageFallback } from '@/components/ui/ImageFallback';
 import { useForm } from '@/components/forms/FormContext';
 import { coreServices, supportingServices } from '@/data/services';
+import { images } from '@/data/images';
 import { staggerContainer, fadeInUp, slideInLeft, slideInRight } from '@/lib/animations';
 
 export function ServicesPage() {
@@ -59,7 +59,11 @@ export function ServicesPage() {
                   className={index % 2 === 1 ? 'lg:order-2' : ''}
                 >
                   <div className="aspect-[4/3] rounded-xl overflow-hidden border border-primary/20">
-                    <ImageFallback icon={service.icon} />
+                    <img
+                      src={images[service.image as keyof typeof images]}
+                      alt={service.name}
+                      className="w-full h-full object-cover"
+                    />
                   </div>
                 </motion.div>
 

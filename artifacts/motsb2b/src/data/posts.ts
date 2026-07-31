@@ -8,7 +8,8 @@ export const posts = [
     date: "2026-07-15",
     category: "Lead Generation",
     readTime: "6 min read",
-    icon: TrendingUp
+    icon: TrendingUp,
+    image: "insightPost1",
   },
   {
     slug: "abm-strategy-industrial-b2b",
@@ -17,7 +18,8 @@ export const posts = [
     date: "2026-07-01",
     category: "Account-Based Marketing",
     readTime: "8 min read",
-    icon: Target
+    icon: Target,
+    image: "insightPost2",
   },
   {
     slug: "sdr-outsourcing-vs-inhouse-b2b",
@@ -26,6 +28,7 @@ export const posts = [
     date: "2026-06-15",
     category: "SDR Outsourcing",
     readTime: "7 min read",
-    icon: Users
+    icon: Users,
+    image: "insightPost3",
   }
 ];

@@ -4,9 +4,8 @@ import { Link } from 'wouter';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { Card } from '@/components/ui/Card';
 import { Badge } from '@/components/ui/Badge';
-import { ImageFallback } from '@/components/ui/ImageFallback';
 import { caseStudies } from '@/data/projects';
-import { Building2 } from 'lucide-react';
+import { images } from '@/data/images';
 import { fadeInUp, staggerContainer } from '@/lib/animations';
 
 export function ProofSection() {
@@ -29,34 +28,49 @@ export function ProofSection() {
         >
           {/* Featured Large Card */}
           <motion.div variants={fadeInUp} className="lg:row-span-2">
-            <Card className="h-full flex flex-col group cursor-pointer">
-              <div className="aspect-video rounded-lg overflow-hidden mb-4 border border-primary/10">
-                <ImageFallback icon={Building2} />
+            <Card className="h-full flex flex-col group cursor-pointer !p-0 overflow-hidden">
+              <div className="aspect-video overflow-hidden">
+                <img
+                  src={images[featured.image as keyof typeof images]}
+                  alt={featured.title}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
               </div>
-              <Badge variant="orange" className="self-start mb-3">
-                {featured.tag}
-              </Badge>
-              <p className="text-xs text-primary font-semibold uppercase tracking-wider mb-2">
-                {featured.eyebrow}
-              </p>
-              <h3 className="text-2xl font-display font-bold mb-3">{featured.title}</h3>
-              <p className="text-muted-foreground mb-2 flex-1">{featured.outcome}</p>
-              <p className="text-xs text-muted-foreground italic">{featured.note}</p>
+              <div className="p-6 flex flex-col flex-1">
+                <Badge variant="orange" className="self-start mb-3">
+                  {featured.tag}
+                </Badge>
+                <p className="text-xs text-primary font-semibold uppercase tracking-wider mb-2">
+                  {featured.eyebrow}
+                </p>
+                <h3 className="text-2xl font-display font-bold mb-3">{featured.title}</h3>
+                <p className="text-muted-foreground mb-2 flex-1">{featured.outcome}</p>
+                <p className="text-xs text-muted-foreground italic">{featured.note}</p>
+              </div>
             </Card>
           </motion.div>
 
           {/* Two Smaller Cards */}
-          {others.map((caseStudy, index) => (
+          {others.map((caseStudy) => (
             <motion.div key={caseStudy.id} variants={fadeInUp}>
-              <Card className="h-full flex flex-col group cursor-pointer">
-                <Badge variant="orange" className="self-start mb-3">
-                  {caseStudy.tag}
-                </Badge>
-                <p className="text-xs text-primary font-semibold uppercase tracking-wider mb-2">
-                  {caseStudy.eyebrow}
-                </p>
-                <h3 className="text-xl font-display font-bold mb-3">{caseStudy.title}</h3>
-                <p className="text-sm text-muted-foreground flex-1">{caseStudy.outcome}</p>
+              <Card className="h-full flex flex-col group cursor-pointer !p-0 overflow-hidden">
+                <div className="aspect-video overflow-hidden">
+                  <img
+                    src={images[caseStudy.image as keyof typeof images]}
+                    alt={caseStudy.title}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
+                <div className="p-6 flex flex-col flex-1">
+                  <Badge variant="orange" className="self-start mb-3">
+                    {caseStudy.tag}
+                  </Badge>
+                  <p className="text-xs text-primary font-semibold uppercase tracking-wider mb-2">
+                    {caseStudy.eyebrow}
+                  </p>
+                  <h3 className="text-xl font-display font-bold mb-3">{caseStudy.title}</h3>
+                  <p className="text-sm text-muted-foreground flex-1">{caseStudy.outcome}</p>
+                </div>
               </Card>
             </motion.div>
           ))}

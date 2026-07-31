@@ -3,9 +3,9 @@ import { motion } from 'framer-motion';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { SectionHeading } from '@/components/ui/SectionHeading';
-import { Card } from '@/components/ui/Card';
 import { useForm } from '@/components/forms/FormContext';
 import { caseStudies, capabilities } from '@/data/projects';
+import { images } from '@/data/images';
 import { staggerContainer, fadeInUp } from '@/lib/animations';
 
 export function ProjectsPage() {
@@ -63,6 +63,15 @@ export function ProjectsPage() {
                   </p>
                   <h2 className="text-3xl md:text-4xl font-display font-bold mb-2">{caseStudy.title}</h2>
                   <p className="text-xl text-muted-foreground">{caseStudy.client_sector}</p>
+                </div>
+
+                {/* Case study image */}
+                <div className="aspect-[16/6] rounded-xl overflow-hidden border border-primary/20">
+                  <img
+                    src={images[caseStudy.image as keyof typeof images]}
+                    alt={caseStudy.title}
+                    className="w-full h-full object-cover"
+                  />
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6">

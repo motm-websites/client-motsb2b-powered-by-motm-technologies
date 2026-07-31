@@ -3,12 +3,28 @@ import { Button } from '@/components/ui/Button';
 import { useForm } from '@/components/forms/FormContext';
 import { company } from '@/data/company';
 import { coreServices } from '@/data/services';
+import { images } from '@/data/images';
 
 export function Footer() {
   const { openForm } = useForm();
 
   return (
     <footer className="bg-[#030810] border-t border-border">
+      {/* OG Brand Banner */}
+      <div className="relative overflow-hidden h-32 border-b border-border">
+        <img
+          src={images.ogImage}
+          alt="MOTSB2B — India's search-first B2B pipeline generation property"
+          className="w-full h-full object-cover opacity-60"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#030810]/80 via-transparent to-[#030810]/80" />
+        <div className="absolute inset-0 flex items-center justify-center">
+          <p className="text-sm font-display font-semibold text-primary/80 uppercase tracking-widest">
+            India's search-first B2B pipeline generation property
+          </p>
+        </div>
+      </div>
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Brand Column */}

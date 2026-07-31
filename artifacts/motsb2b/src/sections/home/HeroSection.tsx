@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/Button';
 import { Badge } from '@/components/ui/Badge';
 import { useForm } from '@/components/forms/FormContext';
 import { company } from '@/data/company';
+import { images } from '@/data/images';
 import { fadeInUp, staggerContainer } from '@/lib/animations';
 
 export function HeroSection() {
@@ -13,7 +14,12 @@ export function HeroSection() {
     <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden blueprint-grid">
       {/* Background Media Layer */}
       <div className="absolute inset-0 z-0">
-        <div className="absolute inset-0 bg-gradient-to-br from-background via-[#0A1628] to-background" />
+        <img
+          src={images.heroPoster}
+          alt="Industrial manufacturing facility"
+          className="w-full h-full object-cover opacity-25"
+        />
+        <div className="absolute inset-0 bg-gradient-to-br from-background/90 via-[#0A1628]/70 to-background/90" />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
       </div>
 
