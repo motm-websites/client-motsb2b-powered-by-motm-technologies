@@ -1,0 +1,164 @@
+[
+  {
+    "id": "hero-poster",
+    "prompt": "A high-contrast, cinematic aerial view of a modern Indian industrial manufacturing plant exterior at dusk, precision machinery visible through expansive factory windows, warm amber-orange glow emanating from production floor lights against a deep navy-blue twilight sky, subtle mist over a facility courtyard, dramatic directional lighting from low sun creating long shadows, Sony A7R IV, 35mm f/2.8, shallow depth of field on foreground architectural detail, photorealistic, premium corporate photography style, NO text, NO logos, NO watermarks",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "section": "hero",
+    "path": "public/images/hero-poster.png"
+  },
+  {
+    "id": "service-lead-generation",
+    "prompt": "Close-up of professional hands holding a tablet displaying a colorful pipeline funnel chart with Indian B2B lead data, warm desk lighting, shallow depth of field, blurred modern office background with dark navy tones, orange accent lighting, premium B2B technology aesthetics, ultra-realistic, NO text, NO logos, NO watermarks",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "services",
+    "path": "public/images/service-lead-generation.png"
+  },
+  {
+    "id": "service-abm",
+    "prompt": "Bird's-eye view of a clean conference room table with strategic planning documents, post-it note clusters representing account targeting, and a laptop showing network diagram, cool natural daylight from floor-to-ceiling windows, professional B2B setting, high-end corporate photography, NO text, NO logos, NO watermarks",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "services",
+    "path": "public/images/service-abm.png"
+  },
+  {
+    "id": "service-appointment-setting",
+    "prompt": "Professional Indian business executive in modern suit smiling during a laptop video call, modern well-lit office with glass partitions, bokeh background of open-plan workspace, warm tungsten accent lighting, authentic B2B sales environment, photorealistic corporate portrait style, NO text, NO logos, NO watermarks",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "services",
+    "path": "public/images/service-appointment-setting.png"
+  },
+  {
+    "id": "service-demand-gen",
+    "prompt": "Abstract visualization of digital signal propagation — concentric orange-blue pulse rings emanating from a central node on a dark navy surface, representing multi-channel broadcast reach, data visualization aesthetic, clean and precise, no clutter, premium tech product photography style, NO text, NO logos, NO watermarks",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "services",
+    "path": "public/images/service-demand-generation.png"
+  },
+  {
+    "id": "service-sdr",
+    "prompt": "A focused team of two Indian sales professionals at adjacent workstations in a modern open-plan office, one on headset, other on laptop, dual monitors, orange accent lighting from task lamps, dark background, authentic outbound sales team environment, editorial documentary photography style, NO text, NO logos, NO watermarks",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "services",
+    "path": "public/images/service-sdr-outsourcing.png"
+  },
+  {
+    "id": "service-sales-outsourcing",
+    "prompt": "Two Indian business professionals in a handshake at the conclusion of a B2B meeting, professional attire, modern meeting room with glass wall overlooking city skyline at dusk, orange-tinted sunset through window, deal-closing moment, premium corporate photography, wide angle with depth, NO text, NO logos, NO watermarks",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "services",
+    "path": "public/images/service-sales-outsourcing.png"
+  },
+  {
+    "id": "industry-manufacturing",
+    "prompt": "Interior of a modern Indian precision manufacturing facility, CNC machines in operation, clean factory floor, blue-tinted industrial lighting with warm accent glow, selective focus on foreground machinery, wide-angle industrial photography, premium photojournalism style, NO text, NO logos, NO watermarks",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industries",
+    "path": "public/images/industry-manufacturing.png"
+  },
+  {
+    "id": "industry-engineering",
+    "prompt": "Indian engineering professional in hard hat reviewing large-format technical drawings at a construction site, dramatic natural light, industrial infrastructure in background, authentic field engineering setting, editorial photography, NO text, NO logos, NO watermarks",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industries",
+    "path": "public/images/industry-engineering.png"
+  },
+  {
+    "id": "industry-automation",
+    "prompt": "Modern industrial robot arm in motion on a clean automated production line, orange safety lighting, dramatic dark industrial background, precision machinery, high-tech manufacturing aesthetic, Sony A1, 85mm f/1.4, motion blur on robot arm, NO text, NO logos, NO watermarks",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industries",
+    "path": "public/images/industry-automation.png"
+  },
+  {
+    "id": "industry-renewable",
+    "prompt": "Aerial view of a large solar farm in a rural Indian landscape at golden hour, warm orange-yellow light across photovoltaic panels stretching to horizon, a few wind turbines in far background, dramatic sky with scattered clouds, drone photography aesthetic, NO text, NO logos, NO watermarks",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "industries",
+    "path": "public/images/industry-renewable-energy.png"
+  },
+  {
+    "id": "proof-epc",
+    "prompt": "Indian EPC project site: large infrastructure construction in progress at dusk, construction cranes against deepening blue sky, site lighting beginning to illuminate foreground equipment, editorial construction project photography, wide angle, premium quality, NO text, NO logos, NO watermarks",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "projects",
+    "path": "public/images/proof-epc.png"
+  },
+  {
+    "id": "proof-manufacturing",
+    "prompt": "Quality inspection scene in a precision component manufacturing facility: gloved hands using micrometers to measure a small precision metal part, blurred clean-room background, cool industrial lighting, shallow depth of field on component, ultra-detailed product photography style, NO text, NO logos, NO watermarks",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "projects",
+    "path": "public/images/proof-manufacturing.png"
+  },
+  {
+    "id": "proof-automation",
+    "prompt": "Premium industrial automation control panel being operated by an Indian engineer, multiple screens showing SCADA interfaces, clean control room environment, blue and orange ambient lighting, technology and precision aesthetic, NO text, NO logos, NO watermarks",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 675,
+    "section": "projects",
+    "path": "public/images/proof-automation.png"
+  },
+  {
+    "id": "insight-lead-generation",
+    "prompt": "Abstract top-down flat lay of a clean desk with a small green plant, open notebook with grid paper, a pen, and a single highlighted data chart printout, warm natural side lighting, editorial still life photography, minimal B2B content aesthetic, NO text, NO logos, NO watermarks",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "insights",
+    "path": "public/images/insight-lead-generation.png"
+  },
+  {
+    "id": "insight-abm",
+    "prompt": "Strategic planning session: overhead view of a large whiteboard with colored sticky notes arranged in clusters, a hand writing with a marker, warm creative office lighting, authentic brainstorming environment, editorial photography, NO text, NO logos, NO watermarks",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "insights",
+    "path": "public/images/insight-abm.png"
+  },
+  {
+    "id": "insight-sdr",
+    "prompt": "Side profile of an Indian professional on a phone call at a modern workstation, thoughtful expression, single desk lamp creating warm rim light against dark background, shallow depth of field blurring background screens, professional editorial portrait, NO text, NO logos, NO watermarks",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 450,
+    "section": "insights",
+    "path": "public/images/insight-sdr.png"
+  },
+  {
+    "id": "og-image",
+    "prompt": "Premium brand composition: dark navy background (#050B16), a glowing orange horizontal line crossing the frame at 1/3 height, below it a subtle grid of faint blue connection nodes, warm cinematic lighting atmosphere, abstract B2B technology brand identity, commercial photography style, NO text, NO logos, NO watermarks",
+    "aspect": "1200x630",
+    "width": 1200,
+    "height": 630,
+    "section": "meta",
+    "path": "public/images/og-image.png"
+  }
+]

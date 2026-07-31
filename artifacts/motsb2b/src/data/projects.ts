@@ -1,0 +1,48 @@
+export const caseStudies = [
+  {
+    id: 'epc-pipeline-visibility',
+    title: 'Pipeline Visibility Beyond Referrals',
+    client_sector: 'EPC Company',
+    eyebrow: 'EPC SECTOR | LEAD GENERATION',
+    challenge: 'Over-reliance on referrals and personal networks for new project opportunities. No structured outreach to new clients. Inconsistent and unpredictable pipeline.',
+    approach: 'MOTSB2B implemented a multi-channel outreach strategy targeting procurement heads and project managers in the EPC sector. Built a structured follow-up process and pipeline visibility dashboard.',
+    outcome: 'Moved from entirely referral-based pipeline to structured outreach with consistent new project meetings. Pipeline visibility established with defined follow-up SLAs.',
+    note: 'Specific numeric results not disclosed per client confidentiality. Available on request.',
+    tag: 'Lead Generation',
+    image: 'proofEPC',
+    featured: true,
+  },
+  {
+    id: 'manufacturing-premium-pricing',
+    title: 'Scalable Growth with Premium Pricing',
+    client_sector: 'Precision Component Manufacturing MNC',
+    eyebrow: 'PRECISION MANUFACTURING | ABM',
+    challenge: 'Strong product quality but difficulty communicating premium value to right buyers. Lost deals to cheaper competitors due to wrong targeting — reaching procurement teams not aligned with quality-first buying.',
+    approach: 'ABM-led targeting strategy focused on high-value accounts with quality-first procurement profiles. Personalized outreach messaging aligned to premium positioning.',
+    outcome: 'Established direct relationships with premium-aligned procurement decision-makers. Improved win rates on high-value accounts. Consistent meeting pipeline with target accounts.',
+    note: 'Specific numeric results not disclosed per client confidentiality. Available on request.',
+    tag: 'ABM',
+    image: 'proofManufacturing',
+    featured: false,
+  },
+  {
+    id: 'automation-abm-growth',
+    title: 'ABM-Led Growth',
+    client_sector: 'Premium Automation Company',
+    eyebrow: 'AUTOMATION | ACCOUNT-BASED MARKETING',
+    challenge: 'Broad, generic outreach not reaching the right decision-makers in the automation sector. No structured account targeting. High outreach volume with low conversion.',
+    approach: 'Implemented full ABM program — target account list, stakeholder mapping, personalized multi-touch outreach sequences, and dedicated follow-up management.',
+    outcome: 'Significant improvement in outreach quality and meeting conversion. Established direct relationships with key decision-makers at target automation accounts. Predictable account-based pipeline.',
+    note: 'Specific numeric results not disclosed per client confidentiality. Available on request.',
+    tag: 'ABM',
+    image: 'proofAutomation',
+    featured: false,
+  },
+];
+
+export const capabilities = [
+  'B2B Lead Generation',
+  'Industrial Sales Execution',
+  'Industrial Marketing',
+  'Account-Based Marketing',
+];

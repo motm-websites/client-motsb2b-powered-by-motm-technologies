@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "MOTSB2B — B2B Pipeline Generation"
+version = "1.0.0"
+id = "artifacts/motsb2b"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19388
+
+[services.development]
+run = "pnpm --filter @workspace/motsb2b run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/motsb2b", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/motsb2b/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19388"
+BASE_PATH = "/"
